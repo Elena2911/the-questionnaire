@@ -8,11 +8,11 @@ form.addEventListener("submit", (event) => {
     const agree = document.getElementById("agree").checked;
 
     const requestBody = {
-        name: name,
-        secondName: secondName,
-        phone: phone,
-        email: email,
-        agree: agree,
+        name,
+        secondName,
+        phone,
+        email,
+        agree,
     };
     fetch("https://polinashneider.space/user", {
             method: "POST",
